@@ -36,8 +36,9 @@ A road runs from the centre to each one, a ring road joins them, and lamps line 
 - **Lit at night.** A sheet of the game's invisible light block stands before and behind each picture, the
   names on the plinths are sea lanterns, and so are the lamps.
 
-The default town is 431,572 blocks in 8,177 commands. Against a server on the same machine, with 20 ms
-between commands, a town of this size was built in just under four minutes.
+The default town is 431,667 blocks in 8,411 commands. Against a server on the same machine, with 20 ms
+between commands, a town of this size was built in just under four minutes. Against a server on Infrared
+with one CPU, across the internet, it took 26 minutes.
 
 ## Run it on Infrared
 
@@ -45,7 +46,7 @@ Run it as a second Product in the same org as your Minecraft server.
 
 1. Make a Product from this repo.
 2. Set the variable `MINECRAFT_ADMIN_URL` to the HTTPS address of the Minecraft server's environment, such
-   as `https://minecraft-server.stw.darkshift.cloud`.
+   as `https://minecraft-server.example.com`.
 3. Set `ADMIN_TOKEN` and mark it secret. Its value is the Minecraft server's own `ADMIN_TOKEN`.
 4. Keep the environment's address signed-in only: whoever can open the page can press Build and Clear. To
    ask for a token as well, set `BUILDER_TOKEN` and mark it secret.
@@ -122,7 +123,7 @@ Set `ADMIN_TOKEN` to the Minecraft server's admin token before `make run`.
 
 | Variable | Default | What it is |
 |---|---|---|
-| `MINECRAFT_ADMIN_URL` | none | The Minecraft server's address, such as `https://minecraft-server.stw.darkshift.cloud`. |
+| `MINECRAFT_ADMIN_URL` | none | The Minecraft server's address, such as `https://minecraft-server.example.com`. |
 | `ADMIN_TOKEN` | none | The Minecraft server's admin token. Mark it secret. It is sent only to that server, and never logged or shown. |
 | `TOWN_X`, `TOWN_Z` | `0`, `0` | The town's centre. |
 | `GROUND_Y` | `64` | The y of the plaza's floor. At 64 the goat's top is y=287. Nothing is built above y=315. |
